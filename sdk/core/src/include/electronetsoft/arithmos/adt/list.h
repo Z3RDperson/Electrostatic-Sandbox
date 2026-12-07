@@ -46,7 +46,7 @@
 #include <sys/types.h>
 
 #ifdef __cplusplus
-extern "C" {
+extern "C" { // disables C++ name mangling .. #include <list.h> directly in C++ wrapper!
 #endif
 
 struct list_element {
