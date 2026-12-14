@@ -24,7 +24,6 @@ public:
 
 private:
     list *m_list{};
-    list_operations *m_ops{};
 };
 
 
